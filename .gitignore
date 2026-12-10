@@ -1,0 +1,13 @@
+# Secret keys: never upload these
+.env
+.streamlit/secrets.toml
+.auth_users.sqlite3*
+
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Computer junk
+.DS_Store
